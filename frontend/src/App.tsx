@@ -38,8 +38,9 @@ function App() {
         justifyContent: 'center',
         display: 'flex',
       }}>
-        <label>Molecule: </label>
+        <label htmlFor="smiles-input">SMILES string: </label>
         <input
+          id="smiles-input"
           value={smiles}
           onChange={(e) => setSmiles(e.target.value)}
           type="text"
